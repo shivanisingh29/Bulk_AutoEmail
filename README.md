@@ -12,15 +12,15 @@ This project is a Bulk Email Sender Web Application built using Python, Streamli
 
 ## Features 
 
-Send emails to multiple recipients
+• Send emails to multiple recipients
 
-User-friendly Streamlit interface
+• User-friendly Streamlit interface
 
-Progress bar for email sending status
+• Progress bar for email sending status
 
-Error handling for failed emails
+• Error handling for failed emails
 
-Delay mechanism to avoid spam detection
+• Delay mechanism to avoid spam detection
 
 
 
@@ -28,13 +28,13 @@ Delay mechanism to avoid spam detection
 
 ## Tech Stack 
 
-Python
+• Python
 
-Streamlit
+• Streamlit
 
-smtplib (SMTP Protocol)
+• smtplib (SMTP Protocol)
 
-Time module
+• Time module
 
 
 
@@ -75,7 +75,7 @@ APP_PASSWORD = "your_app_password"
 
 ## Run the Application 
 
-streamlit run app.py
+• streamlit run app.py
 
 
 ---
@@ -100,11 +100,11 @@ streamlit run app.py
 
 ## Important Notes 
 
-Gmail may block too many emails in a short time
+• Gmail may block too many emails in a short time
 
-Always use delay (time.sleep()) to prevent spam detection
+• Always use delay (time.sleep()) to prevent spam detection
 
-Ensure correct email format
+• Ensure correct email format
 
 
 
@@ -112,15 +112,15 @@ Ensure correct email format
 
 ## Future Improvements 
 
-CSV file upload for email list
+• CSV file upload for email list
 
-Personalized email content (Name-based)
+• Personalized email content (Name-based)
 
-Attachment support
+• Attachment support
 
-Scheduled email sending
+• Scheduled email sending
 
-Email logs storage
+• Email logs storage
 
 
 
