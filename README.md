@@ -113,6 +113,9 @@ APP_PASSWORD = "your_app_password"
 ## Future Improvements 
 
 • CSV file upload for email list
+   cv=st.file_uploader("Attach your CV",type=["pdf","docx"])           
+   if cv is not None:
+      st.success(f"{cv} uploaded successfully")
 
 • Personalized email content (Name-based)
 
@@ -121,6 +124,8 @@ APP_PASSWORD = "your_app_password"
 • Scheduled email sending
 
 • Email logs storage
+
+
 
 
 
